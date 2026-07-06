@@ -1,7 +1,8 @@
-# USDA-Project
+# Nutrient Density & Macro-Micro Profiling (EDA & Visualization)
 USDA Food Dataset Analysis using python and powerbi
 
 USDA Foundation Foods: Interactive Nutritional Density & Macro Profiling
+Dataset Link - https://fdc.nal.usda.gov/download-datasets
 
 An end-to-end data analytics project leveraging Python for relational data consolidation and feature engineering, paired with an interactive Power BI dashboard to map the efficiency frontier of global food resources.
 
