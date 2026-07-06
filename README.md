@@ -40,5 +40,5 @@ Granular Domain Constraints: Implemented targeted contextual visual filters on t
  How to Run the Project
 1. Clone this repository.
 2. Download the source dataset from FoodData Central (April 2026 Release).
-3. Execute the Python script: `python notebooks_or_scripts/data_pipeline_and_engineering.py`
-4. Open the `.pbix` file in Power BI Desktop and refresh the data source paths to your local drive.
+3. Execute the Python script: `main.py`
+4. Open the `food.pbix` file in Power BI Desktop and refresh the data source paths to your local drive.
